@@ -100,14 +100,14 @@ window.CONTENT = {
       }
     ],
     flow: {
-      title: "How a cancellation flows",
-      caption: "The SubPilot pipeline I built: from a user's inbox to a cancelled subscription, with a cheap ML filter in front of the expensive LLM.",
+      title: "What SubPilot does, in plain words",
+      caption: "People forget about paid subscriptions and keep paying for apps they no longer use. SubPilot finds those subscriptions and cancels them for the person. This is the system I built for it:",
       nodes: [
-        { t: "Inbox", d: "Gmail / Outlook via our own integration (CASA-audited)" },
-        { t: "ML filter", d: "Classifier drops irrelevant email — LLM spend $200→$50/day" },
-        { t: "LLM agent", d: "Finds the subscription and plans the cancellation" },
-        { t: "Web · Phone", d: "Agent cancels online or by voice call" },
-        { t: "CRM", d: "~70% of tickets closed automatically, the rest go to CX" }
+        { t: "You connect your email", d: "The app sees receipts and letters from services you pay for" },
+        { t: "Sorting the mail", d: "A small fast model throws out irrelevant letters, so the expensive AI is used 4× less" },
+        { t: "AI agent figures it out", d: "Understands which subscription it is and how to cancel it" },
+        { t: "Cancellation", d: "The agent cancels it on the website or calls the company by phone" },
+        { t: "Done", d: "About 70% of cases need no human; tricky ones go to the support team" }
       ]
     },
     projects: [
@@ -290,14 +290,14 @@ window.CONTENT = {
       }
     ],
     flow: {
-      title: "Как проходит отмена подписки",
-      caption: "Пайплайн SubPilot, который я построил: от почты пользователя до отменённой подписки, с дешёвым ML-фильтром перед дорогой LLM.",
+      title: "Что делает SubPilot — простыми словами",
+      caption: "Люди забывают про платные подписки и месяцами платят за сервисы, которыми не пользуются. SubPilot находит такие подписки и отменяет их за человека. Вот система, которую я для этого построил:",
       nodes: [
-        { t: "Почта", d: "Gmail / Outlook через нашу интеграцию (аудит CASA)" },
-        { t: "ML-фильтр", d: "Классификатор отсекает лишние письма — LLM $200→$50 в день" },
-        { t: "LLM-агент", d: "Находит подписку и планирует отмену" },
-        { t: "Сайт · Звонок", d: "Агент отменяет онлайн или по телефону" },
-        { t: "CRM", d: "~70% обращений закрываются автоматически, остальное — команде поддержки" }
+        { t: "Вы подключаете почту", d: "Приложение видит чеки и письма от сервисов, за которые вы платите" },
+        { t: "Отбор писем", d: "Небольшая быстрая модель отсеивает лишнее, поэтому дорогой ИИ нужен в 4 раза реже" },
+        { t: "ИИ-агент разбирается", d: "Понимает, что это за подписка и как её отменить" },
+        { t: "Отмена", d: "Агент сам отменяет её на сайте или звонит в компанию по телефону" },
+        { t: "Готово", d: "Около 70% случаев — без участия человека, сложные передаются поддержке" }
       ]
     },
     projects: [
@@ -480,14 +480,14 @@ window.CONTENT = {
       }
     ],
     flow: {
-      title: "Жазылымды тоқтату қалай өтеді",
-      caption: "Мен жасаған SubPilot пайплайны: пайдаланушының поштасынан тоқтатылған жазылымға дейін, қымбат LLM алдында арзан ML-сүзгі тұрады.",
+      title: "SubPilot не істейді — қарапайым тілмен",
+      caption: "Адамдар ақылы жазылымдарды ұмытып, қолданбайтын сервистер үшін айлап төлей береді. SubPilot осындай жазылымдарды тауып, адамның орнына тоқтатады. Ол үшін мен жасаған жүйе:",
       nodes: [
-        { t: "Пошта", d: "Gmail / Outlook өз интеграциямыз арқылы (CASA аудиті)" },
-        { t: "ML-сүзгі", d: "Классификатор қажетсіз хаттарды алып тастайды — LLM күніне $200→$50" },
-        { t: "LLM-агент", d: "Жазылымды тауып, тоқтатуды жоспарлайды" },
-        { t: "Сайт · Қоңырау", d: "Агент онлайн немесе телефон арқылы тоқтатады" },
-        { t: "CRM", d: "Өтініштердің ~70%-ы автоматты түрде жабылады, қалғаны қолдау командасына өтеді" }
+        { t: "Поштаңызды қосасыз", d: "Қосымша сіз төлейтін сервистерден келген чектер мен хаттарды көреді" },
+        { t: "Хаттарды іріктеу", d: "Шағын жылдам модель қажетсізін алып тастайды, сондықтан қымбат ЖИ 4 есе сирек қажет" },
+        { t: "ЖИ-агент анықтайды", d: "Бұл қандай жазылым екенін және оны қалай тоқтату керегін түсінеді" },
+        { t: "Тоқтату", d: "Агент оны сайтта өзі тоқтатады немесе компанияға телефон соғады" },
+        { t: "Дайын", d: "Жағдайлардың шамамен 70%-ы адамсыз шешіледі, күрделілері қолдау қызметіне беріледі" }
       ]
     },
     projects: [
