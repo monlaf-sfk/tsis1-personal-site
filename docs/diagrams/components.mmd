@@ -1,0 +1,19 @@
+flowchart LR
+    subgraph Vercel["Vercel static hosting (HTTPS, CSP headers)"]
+        HTML["index.html<br/>semantic skeleton + data-i18n keys"]
+        CSS["css/style.css<br/>design tokens, layout, motion"]
+        CONTENT["js/content.js<br/>kk / ru / en content objects"]
+        APP["js/app.js<br/>i18n engine · renderer · menu · reveal · clock"]
+        E404["404.html + css/404.css"]
+    end
+    GF["Google Fonts<br/>(OFL fonts)"]
+    LS[("localStorage<br/>rk-lang")]
+    TESTS["tests/i18n.test.mjs<br/>node:test"]
+    HTML --> CSS
+    HTML --> CONTENT
+    HTML --> APP
+    APP -- reads --> CONTENT
+    APP -- writes/reads --> LS
+    CSS -- loads --> GF
+    TESTS -- validates --> CONTENT
+    TESTS -- validates --> HTML

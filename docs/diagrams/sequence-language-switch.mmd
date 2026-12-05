@@ -1,0 +1,18 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser
+    participant A as app.js
+    participant C as content.js (window.CONTENT)
+    participant S as localStorage
+    V->>B: open /?lang=kk
+    B->>A: DOMContentLoaded → boot()
+    A->>A: detectLang(): ?lang → localStorage → navigator.language → "en"
+    A->>S: setItem("rk-lang", "kk")
+    A->>C: read CONTENT.kk
+    A->>B: set <html lang>, title, meta; fill [data-i18n]; render lists
+    V->>B: click "РУС"
+    B->>A: click handler → setLang("ru", push=true)
+    A->>S: setItem("rk-lang", "ru")
+    A->>B: history.replaceState(?lang=ru#section)
+    A->>C: read CONTENT.ru
+    A->>B: re-render text in place (scroll position kept)
