@@ -111,7 +111,7 @@
       li.appendChild(el("h3", "project-name", p.name));
       li.appendChild(el("p", "project-text", p.text));
       var tags = el("ul", "tags");
-      tags.setAttribute("aria-label", "Tags");
+      tags.setAttribute("aria-label", t.ui.tags);
       p.tags.forEach(function (tg) { tags.appendChild(el("li", "tag mono", tg)); });
       li.appendChild(tags);
       return li;
@@ -158,8 +158,8 @@
 
   function setLang(lang, push) {
     if (LANGS.indexOf(lang) === -1) lang = "en";
-    storageSet(lang);
     if (push) {
+      storageSet(lang);
       var url = new URL(location.href);
       url.searchParams.set("lang", lang);
       history.replaceState(null, "", url.pathname + url.search + url.hash);
@@ -213,17 +213,27 @@
       var open = btn.getAttribute("aria-expanded") === "true";
       btn.setAttribute("aria-expanded", open ? "false" : "true");
       document.body.classList.toggle("menu-open", !open);
+      setInert(!open);
+      if (!open) { var first = nav.querySelector("a"); if (first) setTimeout(function () { first.focus(); }, 50); }
     });
+    function setInert(on) {
+      ["main", ".footer"].forEach(function (sel) {
+        var n = document.querySelector(sel);
+        if (n) { if (on) n.setAttribute("inert", ""); else n.removeAttribute("inert"); }
+      });
+    }
     nav.addEventListener("click", function (e) {
       if (e.target.tagName === "A") {
         btn.setAttribute("aria-expanded", "false");
         document.body.classList.remove("menu-open");
+        setInert(false);
       }
     });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && document.body.classList.contains("menu-open")) {
         btn.setAttribute("aria-expanded", "false");
         document.body.classList.remove("menu-open");
+        setInert(false);
         btn.focus();
       }
     });

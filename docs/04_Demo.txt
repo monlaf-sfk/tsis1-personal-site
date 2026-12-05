@@ -1,0 +1,15 @@
+Software Engineering - TSIS #01 - Kerimzhanov Rassul
+
+Public HTTPS URL: https://tsis1-site.vercel.app
+Language links:   https://tsis1-site.vercel.app/?lang=kk
+                  https://tsis1-site.vercel.app/?lang=ru
+                  https://tsis1-site.vercel.app/?lang=en
+Final commit:     <fill with: git rev-parse --short HEAD>   (tag v1.0.0)
+Launch date:      05.12.2026
+Test credentials: none — the site has no login.
+Vibe coding tool: Claude Code (Claude Opus 5.5)
+
+Known limitations:
+- Hosted on Vercel instead of InfinityFree (static files are portable to InfinityFree as-is).
+- Without JavaScript only English static labels are shown.
+- Fonts come from Google Fonts; fallback system fonts are used if unavailable.

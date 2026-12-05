@@ -11,11 +11,11 @@ window.CONTENT = {
       status: "Building in Almaty",
       langLabel: "Language",
       menu: "Menu",
-      copied: "Email copied"
+      tags: "Tags"
     },
     nav: {
-      education: "Education", learning: "Learning", work: "Work", projects: "Projects",
-      achievements: "Achievements", plans: "Plans", contact: "Contact"
+      about: "About", education: "Education", learning: "Learning", work: "Work", projects: "Projects",
+      achievements: "Achievements", interests: "Interests", plans: "Plans", contact: "Contact"
     },
     hero: {
       kicker: "Backend engineer · KBTU student · Almaty",
@@ -157,11 +157,11 @@ window.CONTENT = {
       status: "Работаю в Алматы",
       langLabel: "Язык",
       menu: "Меню",
-      copied: "Почта скопирована"
+      tags: "Теги"
     },
     nav: {
-      education: "Образование", learning: "Учёба", work: "Работа", projects: "Проекты",
-      achievements: "Достижения", plans: "Планы", contact: "Контакты"
+      about: "Обо мне", education: "Образование", learning: "Учёба", work: "Работа", projects: "Проекты",
+      achievements: "Достижения", interests: "Интересы", plans: "Планы", contact: "Контакты"
     },
     hero: {
       kicker: "Бэкенд-инженер · студент КБТУ · Алматы",
@@ -219,7 +219,7 @@ window.CONTENT = {
         period: "2025", role: "Full-Stack Engineer", org: "AlmaValley",
         tag: "EdTech · удалённо",
         points: [
-          "Построил документные админ-процессы для двух университетских платформ (общежития, академические записи).",
+          "Построил админ-процессы на основе документооборота для двух университетских платформ (общежития, академические записи).",
           "Превратил монолитный модуль выселения в настраиваемый процесс: на 40% меньше ручных шагов, миграция PostgreSQL без простоя."
         ]
       },
@@ -303,11 +303,11 @@ window.CONTENT = {
       status: "Алматыда жұмыс істеймін",
       langLabel: "Тіл",
       menu: "Мәзір",
-      copied: "Пошта көшірілді"
+      tags: "Тегтер"
     },
     nav: {
-      education: "Білім", learning: "Оқу", work: "Жұмыс", projects: "Жобалар",
-      achievements: "Жетістіктер", plans: "Жоспарлар", contact: "Байланыс"
+      about: "Мен туралы", education: "Білім", learning: "Оқу", work: "Жұмыс", projects: "Жобалар",
+      achievements: "Жетістіктер", interests: "Қызығушылықтар", plans: "Жоспарлар", contact: "Байланыс"
     },
     hero: {
       kicker: "Бэкенд-инженер · ҚБТУ студенті · Алматы",
@@ -317,7 +317,7 @@ window.CONTENT = {
     },
     stats: [
       { n: "2M+", l: "мен жұмыс істейтін өнімнің ақылы пайдаланушылары" },
-      { n: "$200→$50", l: "менің хат классификаторымнан кейінгі LLM-ге күндізгі шығын" },
+      { n: "$200→$50", l: "менің электрондық хат классификаторымнан кейінгі LLM-ге күндізгі шығын" },
       { n: "~70%", l: "қолдау қызметіне түскен өтініштерді енді ЖИ-агенттер шешеді" },
       { n: "4.2→4.6", l: "A/B-тестпен тексерілген өзгерістерден кейінгі дүкендегі рейтинг" }
     ],
@@ -340,7 +340,7 @@ window.CONTENT = {
     ],
     learning: {
       title: "Оқу портфолиосы",
-      intro: "ҚБТУ-дағы таңдаулы курстар және оларда нақты не жасағаным."
+      intro: "ҚБТУ-дағы таңдаулы курстар және оларда нақты не істегенім."
     },
     courses: [
       { code: "SE", name: "Бағдарламалық инженерия", text: "Талаптар, UML, agile-жоспарлау, тестілеу және код-ревью. Бұл сайт — осы курс бойынша TSIS #01 жобам." },
@@ -366,7 +366,7 @@ window.CONTENT = {
         tag: "EdTech · қашықтан",
         points: [
           "Екі университет платформасына (жатақханалар, академиялық жазбалар) құжатқа негізделген әкімшілік процестерді жасадым.",
-          "Монолитті көшу модулін бапталатын процеске айналдырдым: қолмен орындалатын қадамдар 40%-ға азайды, PostgreSQL миграциясы тоқтаусыз өтті."
+          "Жатақханадан шығудың монолитті модулін бапталатын процеске айналдырдым: қолмен орындалатын қадамдар 40%-ға азайды, PostgreSQL миграциясы тоқтаусыз өтті."
         ]
       },
       {

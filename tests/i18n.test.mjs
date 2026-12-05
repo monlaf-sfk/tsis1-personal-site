@@ -70,10 +70,26 @@ test("T-06 HTML basics: lang, charset, viewport, one h1, skip link", () => {
   assert.match(html, /class="skip" href="#main"/);
 });
 
-test("T-07 every nav link points to an existing section id", () => {
+test("T-07 nav links and sections match in both directions", () => {
   const html = read("index.html");
   const hrefs = [...html.matchAll(/class="nav"[\s\S]*?<\/nav>/g)][0][0].match(/href="#([^"]+)"/g).map((h) => h.slice(7, -1));
   for (const id of hrefs) assert.match(html, new RegExp(`id="${id}"`), `no section #${id}`);
+  const sections = [...html.matchAll(/<section class="section[^"]*" id="([^"]+)"/g)].map((m) => m[1]);
+  assert.ok(sections.length >= 9);
+  for (const id of sections) assert.ok(hrefs.includes(id), `section #${id} has no nav link`);
+});
+
+test("T-25 each language is written in the right script", () => {
+  const cyr = (s) => (s.match(/[\u0400-\u04FF]/g) || []).length;
+  const lat = (s) => (s.match(/[A-Za-z]/g) || []).length;
+  const en = strings(C.en).join(" ");
+  assert.equal(cyr(en), 0, "Cyrillic found in English content");
+  for (const l of ["kk", "ru"]) {
+    const s = strings(C[l]).join(" ");
+    assert.ok(cyr(s) > lat(s) * 2, `${l}: mostly not Cyrillic`);
+  }
+  const ru = strings(C.ru).join(" ");
+  assert.doesNotMatch(ru, /[әғқңөұүһі]/i, "Kazakh letters in Russian content");
 });
 
 test("T-08 external links open safely", () => {
@@ -85,7 +101,7 @@ test("T-08 external links open safely", () => {
 
 test("T-09 no private data: phone numbers, GPA or street address", () => {
   const all = read("index.html") + read("js/content.js");
-  assert.doesNotMatch(all, /\+7\s?\(?7\d{2}/, "phone number found");
+  assert.doesNotMatch(all, /(\+7|\b8)[\s(-]?7\d{2}[\s)-]?\d{3}/, "phone number found");
   assert.doesNotMatch(all, /GPA|3\.73/i, "grade found");
   assert.doesNotMatch(all, /ул\.|street|көшесі/i, "address found");
 });
