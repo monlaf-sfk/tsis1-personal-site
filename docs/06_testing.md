@@ -68,7 +68,7 @@ Automated suite: `node --test tests/` (11 tests, Node 18+, no dependencies).
 | D-12 | Terminal was hard to discover (only ⌘K, hidden header button on phones) | User feedback | Floating "terminal" button, button in hero, one-time teaser bubble | v1.1.1 |
 | D-13 | On phones the page was wider than the screen (fixed grain layer with `inset:-50%`, drawer links too wide), so the floating button sat off-screen | CDP probe of element widths at 390 px | `inset:0` for grain, drawer hidden with `clip-path`, smaller wrapping drawer links | v1.1.1 |
 | D-14 | Mini-game: cards expiring after the end still added to "Lost", so HUD and result differed | CDP game test | Expiry ignored when game is over | v1.2.0 |
-| D-05 | Footer "Source" link would 404 for visitors because repo is private | Review | Link removed | initial release |
+| D-05 | Footer "Source" link would 404 for visitors while the repo was private | Review | Link removed; restored after the repo was made public | initial release / v1.2.1 |
 
 ## Security and dependability review
 - **HTTPS:** Vercel serves HTTPS only; HSTS header set (T-19).
@@ -76,8 +76,8 @@ Automated suite: `node --test tests/` (11 tests, Node 18+, no dependencies).
   against a whitelist (`kk|ru|en`); anything else falls back to English.
 - **XSS:** all dynamic text inserted with `textContent`, never `innerHTML`; CSP forbids
   inline and third-party scripts.
-- **Secrets:** none needed; `.vercel/` git-ignored; repository private.
+- **Secrets:** none needed; `.vercel/` git-ignored; full history scanned for tokens/keys before the repository was made public.
 - **Authentication:** not used (no restricted content), so no login page.
 - **Graceful failure:** storage errors caught; no-JS users still see English labels and
   a `<noscript>` contact note; unknown URLs → 404 page.
-- **Backup:** source in git, pushed to a private GitHub repository; Vercel keeps every deployment.
+- **Backup:** source in git, pushed to a public GitHub repository (https://github.com/monlaf-sfk/tsis1-personal-site); Vercel keeps every deployment.

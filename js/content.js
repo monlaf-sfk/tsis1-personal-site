@@ -185,6 +185,7 @@ window.CONTENT = {
     },
     footer: {
       built: "AI-assisted, hand-reviewed",
+      source: "Source code",
       terminal: "Open terminal",
       top: "Back to top ↑"
     }
@@ -374,6 +375,7 @@ window.CONTENT = {
     },
     footer: {
       built: "Сделано с ИИ, проверено вручную",
+      source: "Исходный код",
       terminal: "Открыть терминал",
       top: "Наверх ↑"
     }
@@ -563,6 +565,7 @@ window.CONTENT = {
     },
     footer: {
       built: "ЖИ көмегімен жасалып, қолмен тексерілді",
+      source: "Бастапқы код",
       terminal: "Терминалды ашу",
       top: "Жоғарыға ↑"
     }

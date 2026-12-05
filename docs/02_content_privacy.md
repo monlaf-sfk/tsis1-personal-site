@@ -42,7 +42,7 @@ No photographs, certificates or third-party images are published. No information
 - **Bias in generated text:** AI drafts tended to inflate ("world-class", "expert"). Such wording
   was removed; neutral, verifiable phrasing was kept. Kazakh text was reviewed by the author for
   naturalness, not only literal correctness.
-- **Account security:** GitHub and Vercel accounts must use 2FA (author confirms before submission); repository is private; no secrets
+- **Account security:** GitHub and Vercel accounts must use 2FA (author confirms before submission); repository is public, history scanned before publishing; no secrets
   or tokens in the repository; `.vercel/` is git-ignored.
 
 ## Contact method

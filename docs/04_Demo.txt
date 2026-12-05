@@ -6,6 +6,7 @@ Language links:   https://rassul-kerimzhanov.vercel.app/?lang=kk
                   https://rassul-kerimzhanov.vercel.app/?lang=en
 Final commit:     62c16be (tag v1.2.0)
 Launch date:      05.12.2026
+Repository:       https://github.com/monlaf-sfk/tsis1-personal-site
 Test credentials: none — the site has no login.
 Vibe coding tool: Claude Code (Claude Opus 5.5)
 
