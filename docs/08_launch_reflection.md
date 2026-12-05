@@ -6,7 +6,7 @@
 | Public URL | https://tsis1-site.vercel.app |
 | Hosting | Vercel (free Hobby plan), static deployment |
 | Repository | private GitHub repository `tsis1-personal-site` |
-| Final commit | see `git rev-parse --short HEAD` / tag `v1.0.0` |
+| Final commit | 481db06 (tag `v1.0.0`) |
 | Launch date | 05.12.2026 |
 | Screenshots | add desktop + mobile screenshots of kk / ru / en to the report |
 
