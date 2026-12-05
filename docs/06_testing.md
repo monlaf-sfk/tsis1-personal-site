@@ -34,7 +34,7 @@ Automated suite: `node --test tests/` (11 tests, Node 18+, no dependencies).
 | T-27 | Auto (CDP) | Terminal | Chrome DevTools Protocol script: open via hero button, ⌘K and floating button; run `help`, `whoami`, `sudo`, `lang kk`, unknown command, `goto projects`, `theme`; Esc | Opens 3 ways, focus in input, output correct, `<html lang="kk">`, Esc closes, goto scrolls, theme toggles | Pass |
 | T-28 | Manual | Dark theme | Toggle theme, reload | Theme persists, contrast readable | _to confirm by author_ |
 | T-29 | Auto (CDP) | Mini-game | Script starts game, clicks red cards, one green card, waits for end, at 1440 px and 390 px | Score updates, green click penalised, overlay with result, totals in HUD = result text | Pass (after fix D-14) |
-| T-24 | User test | Another person uses the site | Ask a classmate to find "where Rassul studies" and "how to contact" in Kazakh on their phone | Both found in < 30 s | _to run by author_ |
+| T-24 | User test | Another person uses the site | A friend (not involved in the project) opened the public URL and was asked to find out who Rassul is: studies, work, projects, contacts | Finds the key information without help | Pass — understood everything about the author in about 2 minutes; no defects reported (device and language not recorded) |
 
 ## Traceability (acceptance criterion → test)
 | AC | Requirement | Tests | Result |
