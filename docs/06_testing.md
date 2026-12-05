@@ -31,7 +31,7 @@ Automated suite: `node --test tests/` (11 tests, Node 18+, no dependencies).
 | T-23 | Manual | Lighthouse | DevTools → Lighthouse, mobile + desktop | a11y ≥ 95, perf ≥ 90 | _to run by author, paste scores_ |
 | T-25 | Auto | Correct script per language | `node --test` | no Cyrillic in en; kk/ru mostly Cyrillic; no Kazakh letters in ru | Pass |
 | T-26 | Manual | 3D globe | Drag globe with mouse and finger; reduce-motion on | Rotates; static frame with reduced motion | _to confirm by author_ |
-| T-27 | Manual | Terminal | ⌘K, type `help`, `lang kk`, `goto projects`, `sudo`, Esc | Commands work, language switches, focus returns | _to confirm by author_ |
+| T-27 | Auto (CDP) | Terminal | Chrome DevTools Protocol script: open via hero button, ⌘K and floating button; run `help`, `whoami`, `sudo`, `lang kk`, unknown command, `goto projects`, `theme`; Esc | Opens 3 ways, focus in input, output correct, `<html lang="kk">`, Esc closes, goto scrolls, theme toggles | Pass |
 | T-28 | Manual | Dark theme | Toggle theme, reload | Theme persists, contrast readable | _to confirm by author_ |
 | T-24 | User test | Another person uses the site | Ask a classmate to find "where Rassul studies" and "how to contact" in Kazakh on their phone | Both found in < 30 s | _to run by author_ |
 
@@ -64,6 +64,8 @@ Automated suite: `node --test tests/` (11 tests, Node 18+, no dependencies).
 | D-09 | First visit saved auto-detected language, shared `?lang=` links overwrote saved choice | Agentic review | Save only on explicit button click | review fixes |
 | D-10 | Mobile menu did not move focus; page behind stayed tabbable | Agentic review | Focus first link on open, `inert` on main/footer | review fixes |
 | D-11 | Kazakh: «көшу модулі» meant relocation, not dormitory move-out; «хат» ambiguous | Agentic review | Rephrased | review fixes |
+| D-12 | Terminal was hard to discover (only ⌘K, hidden header button on phones) | User feedback | Floating "terminal" button, button in hero, one-time teaser bubble | v1.1.1 |
+| D-13 | On phones the page was wider than the screen (fixed grain layer with `inset:-50%`, drawer links too wide), so the floating button sat off-screen | CDP probe of element widths at 390 px | `inset:0` for grain, drawer hidden with `clip-path`, smaller wrapping drawer links | v1.1.1 |
 | D-05 | Footer "Source" link would 404 for visitors because repo is private | Review | Link removed | initial release |
 
 ## Security and dependability review

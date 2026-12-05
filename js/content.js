@@ -13,7 +13,9 @@ window.CONTENT = {
       menu: "Menu",
       tags: "Tags",
       theme: "Dark theme",
-      terminal: "Open terminal"
+      terminal: "Open terminal",
+      terminalShort: "terminal",
+      teaser: "psst… try typing sudo here"
     },
     nav: {
       about: "About", education: "Education", learning: "Learning", work: "Work", projects: "Projects",
@@ -23,7 +25,7 @@ window.CONTENT = {
       kicker: "Backend engineer · KBTU student · Almaty",
       lead: "I build backend systems and AI agents for a consumer product with millions of paying users — and study Information Systems at KBTU.",
       cta1: "See my work",
-      hint: "Drag the globe · press ⌘K or / for a terminal",
+      hint: "↻ Drag the globe",
       cta2: "Get in touch"
     },
     stats: [
@@ -201,7 +203,9 @@ window.CONTENT = {
       menu: "Меню",
       tags: "Теги",
       theme: "Тёмная тема",
-      terminal: "Открыть терминал"
+      terminal: "Открыть терминал",
+      terminalShort: "терминал",
+      teaser: "псс… попробуйте написать здесь sudo"
     },
     nav: {
       about: "Обо мне", education: "Образование", learning: "Учёба", work: "Работа", projects: "Проекты",
@@ -211,7 +215,7 @@ window.CONTENT = {
       kicker: "Бэкенд-инженер · студент КБТУ · Алматы",
       lead: "Строю бэкенд и ИИ-агентов для продукта с миллионами платящих пользователей — и учусь на «Информационных системах» в КБТУ.",
       cta1: "Мои работы",
-      hint: "Покрутите глобус · ⌘K или / — терминал",
+      hint: "↻ Покрутите глобус",
       cta2: "Связаться"
     },
     stats: [
@@ -389,7 +393,9 @@ window.CONTENT = {
       menu: "Мәзір",
       tags: "Тегтер",
       theme: "Қараңғы тақырып",
-      terminal: "Терминалды ашу"
+      terminal: "Терминалды ашу",
+      terminalShort: "терминал",
+      teaser: "сс… мұнда sudo деп жазып көріңіз"
     },
     nav: {
       about: "Мен туралы", education: "Білім", learning: "Оқу", work: "Жұмыс", projects: "Жобалар",
@@ -399,7 +405,7 @@ window.CONTENT = {
       kicker: "Бэкенд-инженер · ҚБТУ студенті · Алматы",
       lead: "Миллиондаған ақылы пайдаланушысы бар өнімге бэкенд пен ЖИ-агенттер жасаймын, әрі ҚБТУ-да «Ақпараттық жүйелер» мамандығында оқимын.",
       cta1: "Жұмыстарым",
-      hint: "Глобусты айналдырыңыз · ⌘K немесе / — терминал",
+      hint: "↻ Глобусты айналдырыңыз",
       cta2: "Байланысу"
     },
     stats: [

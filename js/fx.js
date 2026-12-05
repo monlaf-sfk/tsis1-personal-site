@@ -279,6 +279,8 @@
     if (!term) return;
     lastFocus = document.activeElement;
     term.hidden = false;
+    store("rk-term-seen", "1");
+    var tz = document.getElementById("term-teaser"); if (tz) tz.hidden = true;
     document.body.classList.add("term-open");
     if (!out.childElementCount) { line(T().term.welcome, "t-dim"); line(T().term.hint, "t-dim"); }
     setTimeout(function () { input.focus(); }, 30);
@@ -364,11 +366,25 @@
     });
   }
 
+  function wireTeaser() {
+    var tz = document.getElementById("term-teaser"), fab = document.querySelector(".term-fab");
+    if (!tz || !fab) return;
+    setTimeout(function () { fab.classList.add("in"); }, 1800);
+    if (store("rk-term-seen")) return;
+    setTimeout(function () {
+      if (!term || !term.hidden || store("rk-term-seen")) return;
+      tz.textContent = T().ui.teaser;
+      tz.hidden = false;
+      setTimeout(function () { tz.hidden = true; }, 7000);
+    }, 7000);
+    tz.addEventListener("click", openTerm);
+  }
+
   function boot() {
     var tb = document.getElementById("theme-btn");
     if (tb) tb.addEventListener("click", toggleTheme);
     applyTheme(currentTheme());
-    wireStats(); wireProgress(); wireGlobe(); wireTilt(); wireMagnets(); wireTerm();
+    wireStats(); wireProgress(); wireGlobe(); wireTilt(); wireMagnets(); wireTerm(); wireTeaser();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
