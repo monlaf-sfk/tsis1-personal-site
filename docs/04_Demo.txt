@@ -4,7 +4,7 @@ Public HTTPS URL: https://rassul-kerimzhanov.vercel.app
 Language links:   https://rassul-kerimzhanov.vercel.app/?lang=kk
                   https://rassul-kerimzhanov.vercel.app/?lang=ru
                   https://rassul-kerimzhanov.vercel.app/?lang=en
-Final commit:     77576c1 (tag v1.2.1)
+Final commit:     b96f4be (tag v1.2.2)
 Launch date:      05.12.2026
 Repository:       https://github.com/monlaf-sfk/tsis1-personal-site
 Test credentials: none — the site has no login.
