@@ -21,9 +21,12 @@ sections plus `404.html`. No backend, no login, no database, no analytics.
 - Test: `node --test tests/`
 - Deploy: `vercel --prod`
 
+## Files
+`js/app.js` — i18n + rendering (exposes `window.RK`, fires `rk:lang`). `js/fx.js` — globe, flow, tilt, theme, terminal.
+
 ## Conventions
 - CSS: design tokens in `:root`, BEM-ish flat class names, mobile breakpoints 1080/900/640 px.
-- JS: one IIFE in `app.js`, ES5-compatible syntax, no globals except `window.CONTENT`.
+- JS: one IIFE in `app.js`, ES5-compatible syntax, globals only `window.CONTENT` and `window.RK`.
 - Commits: Conventional Commits (`feat:`, `fix:`, `docs:`, `test:`, `refactor:`).
 
 ## Acceptance criteria

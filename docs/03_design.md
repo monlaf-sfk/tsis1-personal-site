@@ -95,6 +95,7 @@ flowchart LR
         CSS["css/style.css<br/>design tokens, layout, motion"]
         CONTENT["js/content.js<br/>kk / ru / en content objects"]
         APP["js/app.js<br/>i18n engine · renderer · menu · reveal · clock"]
+        FX["js/fx.js<br/>3D globe · flow · tilt · theme · terminal"]
         E404["404.html + css/404.css"]
     end
     GF["Google Fonts<br/>(OFL fonts)"]
@@ -104,6 +105,8 @@ flowchart LR
     HTML --> CONTENT
     HTML --> APP
     APP -- reads --> CONTENT
+    HTML --> FX
+    FX -- rk:lang event / window.RK --> APP
     APP -- writes/reads --> LS
     CSS -- loads --> GF
     TESTS -- validates --> CONTENT
@@ -133,6 +136,8 @@ flowchart LR
 | D-2 | Vanilla HTML/CSS/JS, no framework | React/Next.js, Tailwind | + zero dependencies, nothing to audit, fast load, works on any static host (incl. InfinityFree). − Manual DOM code; acceptable at this size (~300 lines). |
 | D-3 | No contact form | Form via third-party service | + no visitor data stored, nothing to validate server-side, no spam. − Visitor must use their own mail client or LinkedIn. |
 | D-4 | Strict CSP without `unsafe-inline` | Permissive CSP | + blocks injected scripts/styles. − All styles must be in files (404 page refactored). |
+| D-6 | Hand-written canvas 3D (perspective projection of a Fibonacci sphere) instead of Three.js | Three.js / WebGL library | + no 600 KB dependency, works under strict CSP, full control; − no lighting/shaders, ~150 lines of math to maintain. |
+| D-7 | Terminal is a client-side command parser over `content.js` | No terminal | + memorable for an engineering audience, reuses the same content in 3 languages, keyboard-first; − extra code; output uses `textContent` only, input capped at 120 chars. |
 | D-5 | Solid colour for the surname instead of outlined text | `-webkit-text-stroke` outline | Outline showed overlapping contours of the variable font; solid colour is cleaner and more legible. |
 
 ## Reuse and licenses

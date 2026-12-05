@@ -30,6 +30,9 @@ Automated suite: `node --test tests/` (11 tests, Node 18+, no dependencies).
 | T-22 | Manual | Browser compatibility | Chrome, Safari, Firefox (desktop), Safari iOS | Same layout, switching works | _to run by author_ |
 | T-23 | Manual | Lighthouse | DevTools → Lighthouse, mobile + desktop | a11y ≥ 95, perf ≥ 90 | _to run by author, paste scores_ |
 | T-25 | Auto | Correct script per language | `node --test` | no Cyrillic in en; kk/ru mostly Cyrillic; no Kazakh letters in ru | Pass |
+| T-26 | Manual | 3D globe | Drag globe with mouse and finger; reduce-motion on | Rotates; static frame with reduced motion | _to confirm by author_ |
+| T-27 | Manual | Terminal | ⌘K, type `help`, `lang kk`, `goto projects`, `sudo`, Esc | Commands work, language switches, focus returns | _to confirm by author_ |
+| T-28 | Manual | Dark theme | Toggle theme, reload | Theme persists, contrast readable | _to confirm by author_ |
 | T-24 | User test | Another person uses the site | Ask a classmate to find "where Rassul studies" and "how to contact" in Kazakh on their phone | Both found in < 30 s | _to run by author_ |
 
 ## Traceability (acceptance criterion → test)

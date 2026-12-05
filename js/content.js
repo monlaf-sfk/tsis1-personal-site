@@ -11,7 +11,9 @@ window.CONTENT = {
       status: "Building in Almaty",
       langLabel: "Language",
       menu: "Menu",
-      tags: "Tags"
+      tags: "Tags",
+      theme: "Dark theme",
+      terminal: "Open terminal"
     },
     nav: {
       about: "About", education: "Education", learning: "Learning", work: "Work", projects: "Projects",
@@ -21,6 +23,7 @@ window.CONTENT = {
       kicker: "Backend engineer · KBTU student · Almaty",
       lead: "I build backend systems and AI agents for a consumer product with millions of paying users — and study Information Systems at KBTU.",
       cta1: "See my work",
+      hint: "Drag the globe · press ⌘K or / for a terminal",
       cta2: "Get in touch"
     },
     stats: [
@@ -94,6 +97,17 @@ window.CONTENT = {
         ]
       }
     ],
+    flow: {
+      title: "How a cancellation flows",
+      caption: "The SubPilot pipeline I built: from a user's inbox to a cancelled subscription, with a cheap ML filter in front of the expensive LLM.",
+      nodes: [
+        { t: "Inbox", d: "Gmail / Outlook via our own integration (CASA-audited)" },
+        { t: "ML filter", d: "Classifier drops irrelevant email — LLM spend $200→$50/day" },
+        { t: "LLM agent", d: "Finds the subscription and plans the cancellation" },
+        { t: "Web · Phone", d: "Agent cancels online or by voice call" },
+        { t: "CRM", d: "~70% of tickets closed automatically, the rest go to CX" }
+      ]
+    },
     projects: [
       { name: "battlestack.ai", year: "2025", text: "Real-time 1v1 competitive programming platform built at nFactorial Incubator: SSE, Judge0, rating-based matchmaking.", tags: ["SSE", "Judge0", "Matchmaking"] },
       { name: "Telegram game bot", year: "2024—", text: "My own game with an in-game economy. Grew it to 3,000+ users and about 500 paying users per month.", tags: ["Python", "Payments", "Growth"] },
@@ -141,8 +155,36 @@ window.CONTENT = {
       title: "Privacy",
       text: "This site uses no cookies, analytics or trackers. Only your language choice is saved in your browser. I publish no phone number, home address, grades or documents here."
     },
+    term: {
+      title: "rassul@almaty: ~",
+      close: "Close terminal",
+      placeholder: "type help",
+      welcome: "Welcome. This terminal is a tiny shell over this website.",
+      hint: "Type help and press Enter. Tab completes, ↑ ↓ history, Esc closes.",
+      help: [
+        "whoami        who I am",
+        "about         short bio",
+        "education     where I study",
+        "work          experience",
+        "projects      things I built",
+        "skills        tech stack",
+        "contact       how to reach me",
+        "goto <id>     scroll to a section (ls lists them)",
+        "lang kk|ru|en switch language",
+        "theme         toggle dark theme",
+        "date          time in Almaty",
+        "clear · exit"
+      ],
+      unknown: "command not found: {cmd}. Try help.",
+      langUsage: "usage: lang kk | ru | en",
+      langSet: "language set to",
+      themeSet: "theme:",
+      gotoUsage: "usage: goto",
+      sudo: "Nice try. This incident will be reported to the ICPC jury."
+    },
     footer: {
       built: "AI-assisted, hand-reviewed",
+      terminal: "Open terminal",
       top: "Back to top ↑"
     }
   },
@@ -157,7 +199,9 @@ window.CONTENT = {
       status: "Работаю в Алматы",
       langLabel: "Язык",
       menu: "Меню",
-      tags: "Теги"
+      tags: "Теги",
+      theme: "Тёмная тема",
+      terminal: "Открыть терминал"
     },
     nav: {
       about: "Обо мне", education: "Образование", learning: "Учёба", work: "Работа", projects: "Проекты",
@@ -167,6 +211,7 @@ window.CONTENT = {
       kicker: "Бэкенд-инженер · студент КБТУ · Алматы",
       lead: "Строю бэкенд и ИИ-агентов для продукта с миллионами платящих пользователей — и учусь на «Информационных системах» в КБТУ.",
       cta1: "Мои работы",
+      hint: "Покрутите глобус · ⌘K или / — терминал",
       cta2: "Связаться"
     },
     stats: [
@@ -240,6 +285,17 @@ window.CONTENT = {
         ]
       }
     ],
+    flow: {
+      title: "Как проходит отмена подписки",
+      caption: "Пайплайн SubPilot, который я построил: от почты пользователя до отменённой подписки, с дешёвым ML-фильтром перед дорогой LLM.",
+      nodes: [
+        { t: "Почта", d: "Gmail / Outlook через нашу интеграцию (аудит CASA)" },
+        { t: "ML-фильтр", d: "Классификатор отсекает лишние письма — LLM $200→$50 в день" },
+        { t: "LLM-агент", d: "Находит подписку и планирует отмену" },
+        { t: "Сайт · Звонок", d: "Агент отменяет онлайн или по телефону" },
+        { t: "CRM", d: "~70% обращений закрываются автоматически, остальное — команде поддержки" }
+      ]
+    },
     projects: [
       { name: "battlestack.ai", year: "2025", text: "Платформа для дуэлей 1 на 1 по спортивному программированию в реальном времени, сделанная в nFactorial Incubator: SSE, Judge0, подбор соперников по рейтингу.", tags: ["SSE", "Judge0", "Matchmaking"] },
       { name: "Игровой Telegram-бот", year: "2024—", text: "Моя собственная игра с внутриигровой экономикой. Вырастил её до 3000+ пользователей и около 500 платящих в месяц.", tags: ["Python", "Платежи", "Рост"] },
@@ -287,8 +343,36 @@ window.CONTENT = {
       title: "Конфиденциальность",
       text: "Сайт не использует cookies, аналитику и трекеры. В браузере сохраняется только выбранный язык. Я не публикую здесь телефон, домашний адрес, оценки и документы."
     },
+    term: {
+      title: "rassul@almaty: ~",
+      close: "Закрыть терминал",
+      placeholder: "введите help",
+      welcome: "Добро пожаловать. Это маленький терминал поверх сайта.",
+      hint: "Введите help и нажмите Enter. Tab — автодополнение, ↑ ↓ — история, Esc — закрыть.",
+      help: [
+        "whoami        кто я",
+        "about         коротко обо мне",
+        "education     где учусь",
+        "work          опыт работы",
+        "projects      что я построил",
+        "skills        стек технологий",
+        "contact       как со мной связаться",
+        "goto <id>     перейти к разделу (ls — список)",
+        "lang kk|ru|en сменить язык",
+        "theme         переключить тёмную тему",
+        "date          время в Алматы",
+        "clear · exit"
+      ],
+      unknown: "команда не найдена: {cmd}. Попробуйте help.",
+      langUsage: "использование: lang kk | ru | en",
+      langSet: "язык переключён на",
+      themeSet: "тема:",
+      gotoUsage: "использование: goto",
+      sudo: "Хорошая попытка. Об инциденте будет сообщено жюри ICPC."
+    },
     footer: {
       built: "Сделано с ИИ, проверено вручную",
+      terminal: "Открыть терминал",
       top: "Наверх ↑"
     }
   },
@@ -303,7 +387,9 @@ window.CONTENT = {
       status: "Алматыда жұмыс істеймін",
       langLabel: "Тіл",
       menu: "Мәзір",
-      tags: "Тегтер"
+      tags: "Тегтер",
+      theme: "Қараңғы тақырып",
+      terminal: "Терминалды ашу"
     },
     nav: {
       about: "Мен туралы", education: "Білім", learning: "Оқу", work: "Жұмыс", projects: "Жобалар",
@@ -313,6 +399,7 @@ window.CONTENT = {
       kicker: "Бэкенд-инженер · ҚБТУ студенті · Алматы",
       lead: "Миллиондаған ақылы пайдаланушысы бар өнімге бэкенд пен ЖИ-агенттер жасаймын, әрі ҚБТУ-да «Ақпараттық жүйелер» мамандығында оқимын.",
       cta1: "Жұмыстарым",
+      hint: "Глобусты айналдырыңыз · ⌘K немесе / — терминал",
       cta2: "Байланысу"
     },
     stats: [
@@ -386,6 +473,17 @@ window.CONTENT = {
         ]
       }
     ],
+    flow: {
+      title: "Жазылымды тоқтату қалай өтеді",
+      caption: "Мен жасаған SubPilot пайплайны: пайдаланушының поштасынан тоқтатылған жазылымға дейін, қымбат LLM алдында арзан ML-сүзгі тұрады.",
+      nodes: [
+        { t: "Пошта", d: "Gmail / Outlook өз интеграциямыз арқылы (CASA аудиті)" },
+        { t: "ML-сүзгі", d: "Классификатор қажетсіз хаттарды алып тастайды — LLM күніне $200→$50" },
+        { t: "LLM-агент", d: "Жазылымды тауып, тоқтатуды жоспарлайды" },
+        { t: "Сайт · Қоңырау", d: "Агент онлайн немесе телефон арқылы тоқтатады" },
+        { t: "CRM", d: "Өтініштердің ~70%-ы автоматты түрде жабылады, қалғаны қолдау командасына өтеді" }
+      ]
+    },
     projects: [
       { name: "battlestack.ai", year: "2025", text: "nFactorial Incubator-да жасалған нақты уақыттағы 1v1 спорттық бағдарламалау платформасы: SSE, Judge0, рейтинг бойынша қарсылас таңдау.", tags: ["SSE", "Judge0", "Matchmaking"] },
       { name: "Ойын Telegram-боты", year: "2024—", text: "Ішкі экономикасы бар өз ойыным. Оны 3000+ пайдаланушыға және айына шамамен 500 ақылы пайдаланушыға дейін өсірдім.", tags: ["Python", "Төлемдер", "Өсу"] },
@@ -433,8 +531,36 @@ window.CONTENT = {
       title: "Құпиялылық",
       text: "Сайт cookie файлдарын, аналитиканы немесе трекерлерді қолданбайды. Браузерде тек таңдалған тіл сақталады. Мұнда телефон нөмірін, үй мекенжайын, бағаларды немесе құжаттарды жарияламаймын."
     },
+    term: {
+      title: "rassul@almaty: ~",
+      close: "Терминалды жабу",
+      placeholder: "help деп жазыңыз",
+      welcome: "Қош келдіңіз. Бұл — сайттың үстіндегі шағын терминал.",
+      hint: "help деп жазып, Enter басыңыз. Tab — толықтыру, ↑ ↓ — тарих, Esc — жабу.",
+      help: [
+        "whoami        мен кіммін",
+        "about         мен туралы қысқаша",
+        "education     қайда оқимын",
+        "work          жұмыс тәжірибесі",
+        "projects      не жасадым",
+        "skills        технологиялар",
+        "contact       байланыс",
+        "goto <id>     бөлімге өту (тізімі — ls)",
+        "lang kk|ru|en тілді ауыстыру",
+        "theme         қараңғы тақырыпты қосу",
+        "date          Алматыдағы уақыт",
+        "clear · exit"
+      ],
+      unknown: "команда табылмады: {cmd}. help деп көріңіз.",
+      langUsage: "қолдану: lang kk | ru | en",
+      langSet: "тіл ауыстырылды:",
+      themeSet: "тақырып:",
+      gotoUsage: "қолдану: goto",
+      sudo: "Жақсы талпыныс. Бұл оқиға туралы ICPC қазылар алқасына хабарланады."
+    },
     footer: {
       built: "ЖИ көмегімен жасалып, қолмен тексерілді",
+      terminal: "Терминалды ашу",
       top: "Жоғарыға ↑"
     }
   }
