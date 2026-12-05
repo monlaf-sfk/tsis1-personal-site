@@ -4,7 +4,7 @@ Public HTTPS URL: https://rassul-kerimzhanov.vercel.app
 Language links:   https://rassul-kerimzhanov.vercel.app/?lang=kk
                   https://rassul-kerimzhanov.vercel.app/?lang=ru
                   https://rassul-kerimzhanov.vercel.app/?lang=en
-Final commit:     481db06 (tag v1.0.0)
+Final commit:     765fa96 (tag v1.1.0)
 Launch date:      05.12.2026
 Test credentials: none — the site has no login.
 Vibe coding tool: Claude Code (Claude Opus 5.5)
