@@ -3,7 +3,7 @@
 ## Launch record
 | Field | Value |
 |-------|-------|
-| Public URL | https://tsis1-site.vercel.app |
+| Public URL | https://rassul-kerimzhanov.vercel.app |
 | Hosting | Vercel (free Hobby plan), static deployment |
 | Repository | private GitHub repository `tsis1-personal-site` |
 | Final commit | 481db06 (tag `v1.0.0`) |

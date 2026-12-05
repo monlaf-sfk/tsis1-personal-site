@@ -1,6 +1,6 @@
 # T6 — Testing, security and quality
 
-Public URL: https://tsis1-site.vercel.app
+Public URL: https://rassul-kerimzhanov.vercel.app
 Automated suite: `node --test tests/` (11 tests, Node 18+, no dependencies).
 
 ## Test log
