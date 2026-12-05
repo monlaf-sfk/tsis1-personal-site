@@ -68,6 +68,7 @@ Automated suite: `node --test tests/` (11 tests, Node 18+, no dependencies).
 | D-12 | Terminal was hard to discover (only ⌘K, hidden header button on phones) | User feedback | Floating "terminal" button, button in hero, one-time teaser bubble | v1.1.1 |
 | D-13 | On phones the page was wider than the screen (fixed grain layer with `inset:-50%`, drawer links too wide), so the floating button sat off-screen | CDP probe of element widths at 390 px | `inset:0` for grain, drawer hidden with `clip-path`, smaller wrapping drawer links | v1.1.1 |
 | D-14 | Mini-game: cards expiring after the end still added to "Lost", so HUD and result differed | CDP game test | Expiry ignored when game is over | v1.2.0 |
+| D-15 | Open mobile menu: language and theme buttons were dark-on-dark and invisible | Screenshot for the report | Controls switch to light colours while the drawer is open | v1.2.2 |
 | D-05 | Footer "Source" link would 404 for visitors while the repo was private | Review | Link removed; restored after the repo was made public | initial release / v1.2.1 |
 
 ## Security and dependability review

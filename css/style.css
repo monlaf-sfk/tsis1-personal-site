@@ -512,3 +512,9 @@ html:not(.ready) .reveal { opacity: 1; transform: none; }
 .footer { padding-bottom: 5.5rem; }
 @media (prefers-reduced-motion: reduce) { .term-fab { transform: none; } }
 .game-playing .term-fab, .game-playing .term-teaser { opacity: 0; pointer-events: none; }
+/* controls stay visible over the open mobile drawer */
+.menu-open .lang, .menu-open .tool-btn { border-color: var(--paper); color: var(--paper); }
+.menu-open .lang button { color: var(--paper); }
+.menu-open .lang button + button { border-left-color: var(--paper); }
+.menu-open .lang button[aria-pressed="true"] { background: var(--paper); color: var(--ink); }
+.menu-open .lang button:hover, .menu-open .tool-btn:hover { background: color-mix(in srgb, var(--paper) 15%, transparent); }
