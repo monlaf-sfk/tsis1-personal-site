@@ -89,21 +89,6 @@
       return li;
     });
 
-    fill("flow-list", t.flow.nodes, function (n, i) {
-      var li = el("li", "flow-node");
-      li.style.setProperty("--d", i);
-      li.appendChild(el("span", "flow-idx mono", String(i + 1).padStart(2, "0")));
-      li.appendChild(el("strong", "flow-name", n.t));
-      li.appendChild(el("span", "flow-desc", n.d));
-      if (i < t.flow.nodes.length - 1) {
-        var w = el("span", "flow-wire");
-        w.setAttribute("aria-hidden", "true");
-        for (var k = 0; k < 3; k++) { var dot = el("i"); dot.style.setProperty("--k", k); w.appendChild(dot); }
-        li.appendChild(w);
-      }
-      return li;
-    });
-
     fill("work-list", t.work, function (w) {
       var li = el("li", "job");
       var head = el("div", "job-head");

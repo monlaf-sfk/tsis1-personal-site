@@ -16,7 +16,7 @@ css/style.css       all presentation (design tokens in :root)
 css/404.css         styles for the 404 page
 js/content.js       ALL text content, one object per language (kk, ru, en)
 js/app.js           language switching, rendering, reveal animations, menu
-js/fx.js            3D globe (canvas), flow diagram, card tilt, dark theme, ⌘K terminal
+js/fx.js            3D globe (canvas), mini-game, card tilt, dark theme, ⌘K terminal
 assets/favicon.svg  own artwork
 tests/              automated checks (node:test, no dependencies)
 docs/               requirements, design, UML, tests, AI workflow, reflection

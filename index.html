@@ -115,13 +115,24 @@
     <!-- WORK -->
     <section class="section" id="work" aria-labelledby="work-title">
       <header class="sec-head"><span class="sec-num" aria-hidden="true">04</span><h2 id="work-title" data-i18n="nav.work">Work</h2></header>
-      <figure class="flow" aria-labelledby="flow-title">
-        <figcaption>
-          <h3 id="flow-title" class="mono sub" data-i18n="flow.title">How a cancellation flows</h3>
-          <p class="flow-cap" data-i18n="flow.caption"></p>
-        </figcaption>
-        <ol class="flow-track" id="flow-list"></ol>
-      </figure>
+      <div class="game" id="game" aria-labelledby="game-title">
+        <div class="game-head">
+          <div>
+            <h3 id="game-title" class="mono sub" data-i18n="game.title">Mini-game: be the AI agent</h3>
+            <p class="game-rules" data-i18n="game.rules"></p>
+          </div>
+          <dl class="game-hud mono">
+            <div><dt data-i18n="game.saved">Saved</dt><dd id="g-saved">$0</dd></div>
+            <div><dt data-i18n="game.lost">Lost</dt><dd id="g-lost">$0</dd></div>
+            <div><dt data-i18n="game.time">Time</dt><dd id="g-time">30</dd></div>
+          </dl>
+        </div>
+        <div class="game-board" id="g-board" aria-live="off"></div>
+        <div class="game-overlay" id="g-overlay">
+          <p class="game-result" id="g-result" aria-live="polite"></p>
+          <button type="button" class="btn btn-solid" id="g-start" data-i18n="game.start">Start</button>
+        </div>
+      </div>
       <ol class="timeline" id="work-list"></ol>
     </section>
 

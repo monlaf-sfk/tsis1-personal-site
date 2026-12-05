@@ -38,7 +38,7 @@
 | FR-11 | Unknown URLs show a three-language 404 page with a link back home. |
 | FR-12 | Page title, meta description and `<html lang>` update to the selected language. |
 | FR-13 | Interactive 3D globe in the hero shows arcs from Almaty to the world; it can be rotated by dragging (mouse and touch). |
-| FR-14 | An animated pipeline diagram in the Work section shows how the subscription-cancellation system works. |
+| FR-14 | A 30-second mini-game in the Work section ("be the AI agent": cancel unused subscriptions, keep used ones) explains what SubPilot does to visitors who never heard of it. |
 | FR-15 | Visitor can toggle a dark theme; choice is saved and follows system preference by default. |
 | FR-16 | A keyboard terminal (⌘K / Ctrl+K / "/") lets visitors run commands: help, whoami, projects, contact, goto, lang, theme. |
 
@@ -78,7 +78,7 @@
 | 7 | Security headers / CSP, 404 page | Must | 2 | Done |
 | 8 | Fix review findings (overflow, outline font artifacts, CSP vs inline styles) | Must | 2 | Done |
 | 9 | Deploy, test public URL, record evidence | Must | 2 | Done |
-| 10 | 3D globe, pipeline flow, card tilt, count-up numbers, scroll progress (FR-13, FR-14) | Should | 3 | Done |
+| 10 | 3D globe, mini-game (replaced a technical pipeline diagram after feedback), card tilt, count-up numbers, scroll progress (FR-13, FR-14) | Should | 3 | Done |
 | 11 | Dark theme (FR-15) and ⌘K terminal (FR-16) | Should | 3 | Done |
 | 12 | More languages (Turkish) | Could | backlog | Not started |
 

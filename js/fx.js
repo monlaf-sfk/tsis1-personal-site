@@ -251,6 +251,99 @@
     });
   }
 
+  /* ================= mini-game: be the AI agent ================= */
+  function wireGame() {
+    var root = document.getElementById("game");
+    if (!root) return;
+    var board = document.getElementById("g-board"), overlay = document.getElementById("g-overlay");
+    var startBtn = document.getElementById("g-start"), result = document.getElementById("g-result");
+    var elSaved = document.getElementById("g-saved"), elLost = document.getElementById("g-lost"), elTime = document.getElementById("g-time");
+    var SUBS = [
+      ["StreamBox", 12.99, "▶"], ["FitClub+", 24.99, "♥"], ["CloudDrive", 9.99, "☁"], ["MusicNow", 10.99, "♪"],
+      ["NewsDaily", 7.99, "≡"], ["PhotoPro", 14.99, "◐"], ["LinguaGo", 12.99, "文"], ["GameVault", 16.99, "◆"],
+      ["VPN Shield", 11.99, "⛨"], ["MealKit", 19.99, "✿"], ["AI Writer", 20.00, "✎"], ["Meditate", 8.99, "☾"]
+    ];
+    var SLOTS = 9, saved, lost, timeLeft, playing = false, spawnT, clockT, ended = false;
+    var money = function (v) { return "$" + v.toFixed(2).replace(/\.00$/, ""); };
+    function hud() { elSaved.textContent = money(saved); elLost.textContent = money(lost); elTime.textContent = timeLeft; }
+    function freeSlots() { return [].filter.call(board.children, function (c) { return !c.firstChild; }); }
+    function build() {
+      board.textContent = "";
+      for (var i = 0; i < SLOTS; i++) { var d = document.createElement("div"); d.className = "g-slot"; board.appendChild(d); }
+    }
+    function spawn() {
+      if (!playing) return;
+      var free = freeSlots();
+      if (free.length) {
+        var slot = free[(Math.random() * free.length) | 0], sub = SUBS[(Math.random() * SUBS.length) | 0];
+        var used = Math.random() < 0.33, t = T().game;
+        var life = Math.max(1500, 2900 - (30 - timeLeft) * 45);
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "g-card " + (used ? "g-used" : "g-unused");
+        b.style.setProperty("--life", life + "ms");
+        b.setAttribute("aria-label", t.cancel + ": " + sub[0] + ", " + money(sub[1]) + t.perMonth + ", " + (used ? t.used : t.unused));
+        var ic = document.createElement("span"); ic.className = "g-ic"; ic.textContent = sub[2]; ic.setAttribute("aria-hidden", "true");
+        var nm = document.createElement("span"); nm.className = "g-name"; nm.textContent = sub[0];
+        var pr = document.createElement("span"); pr.className = "g-price mono"; pr.textContent = money(sub[1]) + t.perMonth;
+        var tg = document.createElement("span"); tg.className = "g-tag mono"; tg.textContent = used ? t.used : t.unused;
+        var bar = document.createElement("span"); bar.className = "g-bar"; bar.setAttribute("aria-hidden", "true");
+        [ic, nm, pr, tg, bar].forEach(function (n) { b.appendChild(n); });
+        var done = false;
+        var expire = setTimeout(function () {
+          if (done || !playing) return; done = true;
+          if (!used) { lost += sub[1]; float(slot, "−" + money(sub[1]), "bad"); hud(); }
+          b.remove();
+        }, life);
+        b.addEventListener("click", function () {
+          if (done || !playing) return; done = true; clearTimeout(expire);
+          if (used) { lost += sub[1]; float(slot, "−" + money(sub[1]), "bad"); root.classList.remove("shake"); void root.offsetWidth; root.classList.add("shake"); }
+          else { saved += sub[1]; float(slot, "+" + money(sub[1]), "good"); }
+          hud(); b.remove();
+        });
+        slot.appendChild(b);
+      }
+      spawnT = setTimeout(spawn, Math.max(380, 800 - (30 - timeLeft) * 14));
+    }
+    function float(slot, text, kind) {
+      var f = document.createElement("span");
+      f.className = "g-float mono " + kind; f.textContent = text; f.setAttribute("aria-hidden", "true");
+      slot.appendChild(f);
+      setTimeout(function () { f.remove(); }, 900);
+    }
+    function showResult() {
+      var t = T().game;
+      result.textContent = t.result.replace("{saved}", money(saved)).replace("{lost}", money(lost));
+      startBtn.textContent = t.again;
+    }
+    function end() {
+      playing = false; ended = true;
+      document.body.classList.remove("game-playing");
+      clearTimeout(spawnT); clearInterval(clockT);
+      [].forEach.call(board.querySelectorAll(".g-card"), function (c) { c.remove(); });
+      showResult();
+      overlay.hidden = false;
+      startBtn.focus();
+    }
+    function start() {
+      saved = 0; lost = 0; timeLeft = 30; playing = true; ended = false;
+      document.body.classList.add("game-playing");
+      build(); hud();
+      overlay.hidden = true;
+      spawn();
+      clockT = setInterval(function () { timeLeft--; hud(); if (timeLeft <= 0) end(); }, 1000);
+      var first = board.querySelector(".g-card"); if (first) first.focus();
+    }
+    startBtn.addEventListener("click", start);
+    document.addEventListener("rk:lang", function () {
+      if (ended) showResult();
+      else if (!playing) { startBtn.textContent = T().game.start; result.textContent = ""; }
+    });
+    // pause-free: stop when the board scrolls fully out of view
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { if (!es[0].isIntersecting && playing) end(); }).observe(root);
+    build();
+  }
+
   /* ================= magnetic buttons ================= */
   function wireMagnets() {
     if (reduce || !fine) return;
@@ -384,7 +477,7 @@
     var tb = document.getElementById("theme-btn");
     if (tb) tb.addEventListener("click", toggleTheme);
     applyTheme(currentTheme());
-    wireStats(); wireProgress(); wireGlobe(); wireTilt(); wireMagnets(); wireTerm(); wireTeaser();
+    wireStats(); wireProgress(); wireGlobe(); wireTilt(); wireMagnets(); wireTerm(); wireTeaser(); wireGame();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();

@@ -22,7 +22,7 @@ sections plus `404.html`. No backend, no login, no database, no analytics.
 - Deploy: `vercel --prod`
 
 ## Files
-`js/app.js` — i18n + rendering (exposes `window.RK`, fires `rk:lang`). `js/fx.js` — globe, flow, tilt, theme, terminal.
+`js/app.js` — i18n + rendering (exposes `window.RK`, fires `rk:lang`). `js/fx.js` — globe, mini-game, tilt, theme, terminal.
 
 ## Conventions
 - CSS: design tokens in `:root`, BEM-ish flat class names, mobile breakpoints 1080/900/640 px.

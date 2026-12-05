@@ -99,16 +99,15 @@ window.CONTENT = {
         ]
       }
     ],
-    flow: {
-      title: "What SubPilot does, in plain words",
-      caption: "People forget about paid subscriptions and keep paying for apps they no longer use. SubPilot finds those subscriptions and cancels them for the person. This is the system I built for it:",
-      nodes: [
-        { t: "You connect your email", d: "The app sees receipts and letters from services you pay for" },
-        { t: "Sorting the mail", d: "A small fast model throws out irrelevant letters, so the expensive AI is used 4× less" },
-        { t: "AI agent figures it out", d: "Understands which subscription it is and how to cancel it" },
-        { t: "Cancellation", d: "The agent cancels it on the website or calls the company by phone" },
-        { t: "Done", d: "About 70% of cases need no human; tricky ones go to the support team" }
-      ]
+    game: {
+      title: "Mini-game: be the AI agent",
+      rules: "Subscriptions keep charging money. Cancel the ones nobody uses (red) before the timer runs out — but don't touch the ones the person needs (green). 30 seconds.",
+      saved: "Saved", lost: "Lost", time: "Time",
+      start: "Start", again: "Play again",
+      unused: "not used", used: "in use",
+      cancel: "Cancel subscription",
+      perMonth: "/mo",
+      result: "You saved {saved} and lost {lost}. My real agent does this automatically for millions of people."
     },
     projects: [
       { name: "battlestack.ai", year: "2025", text: "Real-time 1v1 competitive programming platform built at nFactorial Incubator: SSE, Judge0, rating-based matchmaking.", tags: ["SSE", "Judge0", "Matchmaking"] },
@@ -289,16 +288,15 @@ window.CONTENT = {
         ]
       }
     ],
-    flow: {
-      title: "Что делает SubPilot — простыми словами",
-      caption: "Люди забывают про платные подписки и месяцами платят за сервисы, которыми не пользуются. SubPilot находит такие подписки и отменяет их за человека. Вот система, которую я для этого построил:",
-      nodes: [
-        { t: "Вы подключаете почту", d: "Приложение видит чеки и письма от сервисов, за которые вы платите" },
-        { t: "Отбор писем", d: "Небольшая быстрая модель отсеивает лишнее, поэтому дорогой ИИ нужен в 4 раза реже" },
-        { t: "ИИ-агент разбирается", d: "Понимает, что это за подписка и как её отменить" },
-        { t: "Отмена", d: "Агент сам отменяет её на сайте или звонит в компанию по телефону" },
-        { t: "Готово", d: "Около 70% случаев — без участия человека, сложные передаются поддержке" }
-      ]
+    game: {
+      title: "Мини-игра: побудь ИИ-агентом",
+      rules: "Подписки списывают деньги. Отменяй ненужные (красные), пока не истёк таймер, — но не трогай те, которыми человек пользуется (зелёные). 30 секунд.",
+      saved: "Сэкономлено", lost: "Потеряно", time: "Время",
+      start: "Играть", again: "Ещё раз",
+      unused: "не пользуется", used: "нужна",
+      cancel: "Отменить подписку",
+      perMonth: "/мес",
+      result: "Ты сэкономил {saved} и потерял {lost}. Мой настоящий агент делает это автоматически для миллионов людей."
     },
     projects: [
       { name: "battlestack.ai", year: "2025", text: "Платформа для дуэлей 1 на 1 по спортивному программированию в реальном времени, сделанная в nFactorial Incubator: SSE, Judge0, подбор соперников по рейтингу.", tags: ["SSE", "Judge0", "Matchmaking"] },
@@ -479,16 +477,15 @@ window.CONTENT = {
         ]
       }
     ],
-    flow: {
-      title: "SubPilot не істейді — қарапайым тілмен",
-      caption: "Адамдар ақылы жазылымдарды ұмытып, қолданбайтын сервистер үшін айлап төлей береді. SubPilot осындай жазылымдарды тауып, адамның орнына тоқтатады. Ол үшін мен жасаған жүйе:",
-      nodes: [
-        { t: "Поштаңызды қосасыз", d: "Қосымша сіз төлейтін сервистерден келген чектер мен хаттарды көреді" },
-        { t: "Хаттарды іріктеу", d: "Шағын жылдам модель қажетсізін алып тастайды, сондықтан қымбат ЖИ 4 есе сирек қажет" },
-        { t: "ЖИ-агент анықтайды", d: "Бұл қандай жазылым екенін және оны қалай тоқтату керегін түсінеді" },
-        { t: "Тоқтату", d: "Агент оны сайтта өзі тоқтатады немесе компанияға телефон соғады" },
-        { t: "Дайын", d: "Жағдайлардың шамамен 70%-ы адамсыз шешіледі, күрделілері қолдау қызметіне беріледі" }
-      ]
+    game: {
+      title: "Мини-ойын: ЖИ-агент болып көр",
+      rules: "Жазылымдар ақша шешіп жатыр. Таймер біткенше қажетсіздерін (қызыл) тоқтат, бірақ адам қолданатындарына (жасыл) тиме. 30 секунд.",
+      saved: "Үнемделді", lost: "Жоғалды", time: "Уақыт",
+      start: "Ойнау", again: "Тағы да",
+      unused: "қолданылмайды", used: "қажет",
+      cancel: "Жазылымды тоқтату",
+      perMonth: "/ай",
+      result: "Сен {saved} үнемдеп, {lost} жоғалттың. Менің нақты агентім мұны миллиондаған адам үшін автоматты түрде жасайды."
     },
     projects: [
       { name: "battlestack.ai", year: "2025", text: "nFactorial Incubator-да жасалған нақты уақыттағы 1v1 спорттық бағдарламалау платформасы: SSE, Judge0, рейтинг бойынша қарсылас таңдау.", tags: ["SSE", "Judge0", "Matchmaking"] },
